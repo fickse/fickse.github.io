@@ -1,125 +1,86 @@
-
 <!DOCTYPE html>
-
 <html lang="en">
-
-    <title>Steve Fick</title>
-
+<head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steve Fick - Geospatial Data Scientist</title>
+    <meta name="description" content="Steve Fick - Geospatial Data Scientist, Environmental Modeling, Spatial Ecology">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-
-    <link rel='stylesheet' href='assets/main2.css' type='text/css' media='screen' />
-
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-
-    <script src="https://use.fontawesome.com/35b91d322e.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
 
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-151322239-1"></script>
+</head>
+<body>
 
-    <body>
-
-        <!--HEADER-->
-        <!-- Header -->
-<header class="w3-display-container w3-content w3-center" style="max-width:1500px">
-
-    <img class="w3-image" src="images/Banner.png" alt="Me" width="1500" height="600">
-
-    <div class="w3-display-middle w3-padding-large w3-wide w3-text-light-grey w3-center">
-        <h1 class="w3-hide-medium w3-hide-small w3-xxxlarge">STEVE FICK</h1>
-        <h5 class="w3-hide-large" style="white-space:nowrap">STEVE FICK</h5>
-        <h3 class="w3-hide-medium w3-hide-small"><!--SUBTITLE--></h3>
-    </div>
-
-    <!-- Navbar (placed at the bottom of the header image) -->
-<!--
-    <div class="w3-bar w3-light-grey w3-round w3-display-bottommiddle w3-hide-small" style="bottom:-16px">
-        <a href="index.html" class="w3-bar-item w3-button">Home</a>
-        <a href="projects.html" class="w3-bar-item w3-button">Projects</a>
-        <a href="publications.html" class="w3-bar-item w3-button">Publications</a>
-        <a href="cv.html" class="w3-bar-item w3-button">CV</a>
-        <a href="photography.html" class="w3-bar-item w3-button">Photography</a>
-
-    </div>
--->
-    <!-- Navbar on small screens -->
-<!--
-    <div class="w3-center w3-light-grey w3-padding-16 w3-hide-large w3-hide-medium">
-
-        <div class="w3-bar w3-light-grey">
-
-            <a href="index.html" class="w3-bar-item w3-button">Home</a>
-
-            <a href="projects.html" class="w3-bar-item w3-button">Projects</a>
-
-            <a href="publications.html" class="w3-bar-item w3-button">Pubs</a>
-
-            <a href="cv.html" class="w3-bar-item w3-button">CV</a>
-
-            <a href="photography.html" class="w3-bar-item w3-button">Photo</a>
+    <!-- Header Banner -->
+    <header class="site-header">
+        <div class="banner-container">
+            <img class="banner-img" src="images/Banner.png" alt="Header Banner">
+            <div class="banner-overlay">
+                <h1 class="banner-title">STEVE FICK</h1>
+                <p class="banner-subtitle">Geospatial Data Scientist</p>
+            </div>
         </div>
-    </div>
+    </header>
 
--->
+    <!-- Navigation Bar -->
+    <nav class="nav-container">
+        <div class="nav-inner">
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="photography.html">Photography</a></li>
+            </ul>
+        </div>
+    </nav>
 
-<div id="nav">
-	<ul>
-		<li>
-            <a href="index.html" class="w3-bar-item w3-button">Home</a>
-		</li>
-		<li>
-		
-            <a href="projects.html" class="w3-bar-item w3-button">Projects</a>
-		</li>
-		<li>
-            <a href="publications.html" class="w3-bar-item w3-button">Pubs</a>
-		</li>
-		<li>
-            <a href="cv.html" class="w3-bar-item w3-button">CV</a>
-		</li>
-		<li>
-            <a href="photography.html" class="w3-bar-item w3-button">Photos</a>
-		</li>
-</ul>
+    <main class="container">
+        <!-- Bio Greeter Card -->
+        <section class="bio-card">
+            <div class="bio-text">
+                <h2 class="greeting-title">Hi, I'm Steve <img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f44b.svg" alt="👋" width="32" height="32" style="vertical-align: -5px; margin-left: 4px; display: inline-block;"></h2>
+                <p>
+                    I develop tools and datasets for evidence-based decision making. My areas of specialization include <strong>environmental modeling</strong>, <strong>data science</strong>, <strong>spatial ecology</strong>, and <strong>restoration ecology</strong>.
+                </p>
+                <div class="social-links">
+                    <a href="https://scholar.google.com/citations?user=Y4h2OOoAAAAJ&hl=en" class="social-badge" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24"><path d="M12 24a12 12 0 1 1 12-12 12.013 12.013 0 0 1-12 12zm0-22a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2zM12 5.25L3.75 10.5l3 1.8v3.45a5.25 5.25 0 0 0 10.5 0V12.3l3-1.8zm3.75 8.7a3.75 3.75 0 0 1-7.5 0v-2.175l3.75 2.25 3.75-2.25z"/></svg>
+                        Google Scholar
+                    </a>
+                    <a href="https://github.com/fickse" class="social-badge" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                        GitHub
+                    </a>
+                    <a href="https://fickse.wordpress.com/" class="social-badge" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24"><path d="M12.158 0C5.457 0 0 5.457 0 12.158c0 6.701 5.457 12.158 12.158 12.158 6.701 0 12.158-5.457 12.158-12.158C24.316 5.457 18.859 0 12.158 0zm.116 22.951a10.741 10.741 0 0 1-6.196-1.956l5.221-14.3 5.37 14.3a10.718 10.718 0 0 1-4.395 1.956zm-7.66-3.87a10.744 10.744 0 0 1-3.243-7.532c0-2.882 1.135-5.498 2.977-7.443l4.317 11.833-4.051 3.142zm14.869-7.391c.07.721-.108 1.488-.418 2.193l-3.327-9.65c1.868 1.704 3.045 4.144 3.045 6.857 0 .203-.01.403-.028.601z"/></svg>
+                        Blog
+                    </a>
+                    <a href="https://www.linkedin.com/in/steve-fick-334652195/" class="social-badge" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        LinkedIn
+                    </a>
+                    <a href="https://orcid.org/0000-0002-3548-6966" class="social-badge" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.016-5.325 5.016h-3.919V7.416zm1.444 1.303v7.444h2.297c2.359 0 3.75-1.572 3.75-3.722 0-2.016-1.284-3.722-3.741-3.722h-2.306z"/></svg>
+                        ORCID
+                    </a>
+                </div>
+            </div>
+            <img class="bio-avatar" src="images/steve2bwborder.JPG" alt="Steve Fick Profile Picture">
+        </section>
+    </main>
 
-</div>
-</header>
-        
-<div class="w3-content w3-padding-large" id="portfolio">
-    
+    <footer class="site-footer">
+        <p>&copy; Steve Fick &bull; Geospatial Data Scientist &bull; <a href="https://github.com/fickse" target="_blank" rel="noopener">GitHub</a></p>
+    </footer>
 
-
-
-	<div class="main">
-
-
-	<div id="greeter">
-	
-        <div class="textbox"> 
-	<!-- <h1> Steve Fick </h1> <br>           -->
-	I develop tools and datasets for evidence-based decision making. My areas of specialization include environmental modeling, data science, spatial ecology, and restoration ecology.
-            <br><br>
-</div>
-<img class="avatar" src="images/steve2bwborder.JPG" alt="Me"><br>
-	
-</div>
-
-<a href="https://scholar.google.com/citations?user=Y4h2OOoAAAAJ&hl=en">
-                <i class="ai ai-google-scholar ai-1x"></i></a>   
-                <a href="https://github.com/fickse"<i class="fa fa-github fa-4"></i></a> <a href="https://fickse.wordpress.com/">blog</a>    
-                <a href="https://www.linkedin.com/in/steve-fick-334652195/"> linkedin </a>
-
-                <a href="https://orcid.org/0000-0002-3548-6966"><i class="ai ai-orcid ai-1x"></i></a></div>
-
-    </div>
-
-</div>
-
-
-
-    </body>
-
+</body>
 </html>

@@ -1,101 +1,135 @@
-
 <!DOCTYPE html>
-
 <html lang="en">
-
-    <title>photography</title>
-
+<head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography - Steve Fick</title>
+    <meta name="description" content="Landscape and ecological photography by Steve Fick.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-
-    <link rel='stylesheet' href='assets/main2.css' type='text/css' media='screen' />
-
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-
-    <script src="https://use.fontawesome.com/35b91d322e.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
 
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-151322239-1"></script>
+</head>
+<body class="photo-page">
 
-    <body style="background-color:black;">
+    <!-- Header Banner -->
+    <header class="site-header">
+        <div class="banner-container">
+            <img class="banner-img" src="images/Banner.png" alt="Header Banner">
+            <div class="banner-overlay">
+                <h1 class="banner-title">PHOTOGRAPHY</h1>
+                <p class="banner-subtitle">Fieldwork & Landscape Images</p>
+            </div>
+        </div>
+    </header>
 
-        <!--HEADER-->
-        <!-- Header -->
-<header class="w3-display-container w3-content w3-center" style="max-width:1500px">
+    <!-- Navigation Bar -->
+    <nav class="nav-container">
+        <div class="nav-inner">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="photography.html" class="active">Photography</a></li>
+            </ul>
+        </div>
+    </nav>
 
-    <img class="w3-image" src="images/Banner.png" alt="Me" width="1500" height="600">
+Some photography using Near Infra Red and other Spectra
+    
+    <main class="container">
+        <!-- To add new photos, copy your image into the images/ directory and add a new photo-card div below: -->
+        <div class="photo-grid">
+            <div class="photo-card">
+                <img src="images/colorado.JPG" alt="Colorado Plateau Landscape" loading="lazy">
+            </div>
+            <div class="photo-card">
+                <img src="images/tilden.JPG" alt="Tilden Regional Park" loading="lazy">
+            </div>
+            <div class="photo-card">
+                <img src="images/balanced.jpg" alt="Balanced Rock Arid Field Site" loading="lazy">
+            </div>
+            <div class="photo-card">
+                <img src="images/sierra.png" alt="Sierra Nevada Mountains" loading="lazy">
+            </div>
+            <div class="photo-card">
+                <img src="images/lasal.JPG" alt="Sierra La Sal" loading="lazy">
+            </div>
+            <div class="photo-card">
+                <img src="images/Ethiopia.JPG" alt="Ethiopia" loading="lazy">
+            </div>
+            <div class="photo-card">
+                <img src="images/big island.JPG" alt="The Big Island" loading="lazy">
+            </div>
+            <div class="photo-card">
+                <img src="images/sahara.JPG" alt="The Sahara" loading="lazy">
+            </div>
+            <div class="photo-card">
+                <img src="images/eye_copernicus.JPG" alt="Somewhere in the Sahara" loading="lazy">
+            </div>
+            <div class="photo-card">
+                <img src="images/IMG_5492.JPG" alt="Bay Area Near Infra Red" loading="lazy">
+            </div>
 
-    <div class="w3-display-middle w3-padding-large w3-wide w3-text-light-grey w3-center">
-        <h1 class="w3-hide-medium w3-hide-small w3-xxxlarge">PHOTOGRAPHY</h1>
-        <h5 class="w3-hide-large" style="white-space:nowrap">PHOTOGRAPHY</h5>
-        <h3 class="w3-hide-medium w3-hide-small"><!--SUBTITLE--></h3>
-    </div>
 
-    <!-- Navbar (placed at the bottom of the header image) -->
-<!--
-    <div class="w3-bar w3-light-grey w3-round w3-display-bottommiddle w3-hide-small" style="bottom:-16px">
-        <a href="index.html" class="w3-bar-item w3-button">Home</a>
-        <a href="projects.html" class="w3-bar-item w3-button">Projects</a>
-        <a href="publications.html" class="w3-bar-item w3-button">Publications</a>
-        <a href="cv.html" class="w3-bar-item w3-button">CV</a>
-        <a href="photography.html" class="w3-bar-item w3-button">Photography</a>
+        </div>
+    </main>
 
-    </div>
--->
-    <!-- Navbar on small screens -->
-<!--
-    <div class="w3-center w3-light-grey w3-padding-16 w3-hide-large w3-hide-medium">
-
-        <div class="w3-bar w3-light-grey">
-
-            <a href="index.html" class="w3-bar-item w3-button">Home</a>
-
-            <a href="projects.html" class="w3-bar-item w3-button">Projects</a>
-
-            <a href="publications.html" class="w3-bar-item w3-button">Pubs</a>
-
-            <a href="cv.html" class="w3-bar-item w3-button">CV</a>
-
-            <a href="photography.html" class="w3-bar-item w3-button">Photo</a>
+    <!-- Fullscreen Lightbox Modal -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image Preview">
+        <div class="lightbox-content">
+            <button id="lightbox-close" class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+            <img id="lightbox-img" class="lightbox-img" src="" alt="Expanded View">
         </div>
     </div>
 
--->
+    <footer class="site-footer">
+        <p>&copy; Steve Fick &bull; Geospatial Data Scientist &bull; <a href="https://github.com/fickse" target="_blank" rel="noopener">GitHub</a></p>
+    </footer>
 
-<div id="nav">
-	<ul>
-		<li>
-            <a href="index.html" class="w3-bar-item w3-button">Home</a>
-		</li>
-		<li>
-		
-            <a href="projects.html" class="w3-bar-item w3-button">Projects</a>
-		</li>
-		<li>
-            <a href="publications.html" class="w3-bar-item w3-button">Pubs</a>
-		</li>
-		<li>
-            <a href="cv.html" class="w3-bar-item w3-button">CV</a>
-		</li>
-		<li>
-            <a href="photography.html" class="w3-bar-item w3-button">Photos</a>
-		</li>
-</ul>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxClose = document.getElementById('lightbox-close');
+            const photoCards = document.querySelectorAll('.photo-card img');
 
-</div>
-</header>
-        
-<br>
-<img src="images/colorado.JPG" class="photo"/>
-<img src="images/tilden.JPG"  class="photo"/>
-<img src="images/balanced.jpg"  class="photo"/>
-<img src="images/sierra.png"  class="photo"/>
+            photoCards.forEach(img => {
+                img.addEventListener('click', () => {
+                    lightboxImg.src = img.src;
+                    lightboxImg.alt = img.alt || 'Full View';
+                    lightbox.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                });
+            });
 
+            const closeLightbox = () => {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            };
 
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox || e.target === lightboxClose) {
+                    closeLightbox();
+                }
+            });
 
-    </body>
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+                    closeLightbox();
+                }
+            });
+        });
+    </script>
 
+</body>
 </html>
