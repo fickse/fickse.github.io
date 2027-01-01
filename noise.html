@@ -32,6 +32,10 @@
             height: 450px; 
         }
 
+        .full-width {
+            grid-column: 1 / -1;
+        }
+
         /* Mobile Optimization Media Query */
         @media (max-width: 900px) {
             body {
@@ -69,12 +73,16 @@
         <div class="chart-card">
             <div id="figw" class="plot-window"></div>
         </div>
+        <div class="chart-card full-width">
+            <div id="spectro" class="plot-window"></div>
+        </div>
     </div>
     
     <script>
         const cacheBuster = new Date().getTime();
 
-        const r2Url = "https://pub-aee2639b453f46b9abdecd3d0784be68.r2.dev/data.json?v=${cacheBuster}";
+        const r2Url = `https://pub-aee2639b453f46b9abdecd3d0784be68.r2.dev/data.json?v=${cacheBuster}`;
+        const spectroUrl = `https://pub-aee2639b453f46b9abdecd3d0784be68.r2.dev/spectro.json?v=${cacheBuster}`;
 
         async function fetchAndRenderDashboard() {
             try {
@@ -110,7 +118,25 @@
             }
         }
 
-        document.addEventListener('DOMContentLoaded', fetchAndRenderDashboard);
+        async function fetchAndRenderSpectrogram() {
+            const targetDiv = document.getElementById('spectro');
+            try {
+                const response = await fetch(spectroUrl);
+                if (!response.ok) {
+                    throw new Error(`HTTP error! Status: ${response.status}`);
+                }
+                const spectroData = await response.json();
+                Plotly.newPlot('spectro', spectroData.data, spectroData.layout, { responsive: true });
+            } catch (error) {
+                console.error("Failed to load spectrogram:", error);
+                targetDiv.innerText = "Error loading spectrogram: " + error.message;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            fetchAndRenderDashboard();
+            fetchAndRenderSpectrogram();
+        });
     </script>
 
 </body>
